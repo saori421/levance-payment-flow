@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>レバンス｜個別相談→成約→入金確認フロー</title>
+<style>
+  html,body{margin:0;padding:0;background:#F4F6FA;}
+  .page{max-width:1080px;margin:0 auto;padding:16px 12px 48px;}
+  svg{width:100%;height:auto;display:block;}
+</style>
+</head>
+<body>
+<div class="page">
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="2320" viewBox="0 0 1080 2320" font-family="'Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif">
+  <defs>
+    <marker id="arGray" viewBox="0 0 10 10" markerWidth="9" markerHeight="9" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#aeb6c6"/></marker>
+    <marker id="arBlue" viewBox="0 0 10 10" markerWidth="9" markerHeight="9" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B8DEF"/></marker>
+    <marker id="arOrange" viewBox="0 0 10 10" markerWidth="9" markerHeight="9" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#E8731E"/></marker>
+  </defs>
+
+  <rect width="1080" height="2320" fill="#F4F6FA"/>
+
+  <!-- ===== header ===== -->
+  <rect x="0" y="0" width="1080" height="118" fill="#1F2A44"/>
+  <rect x="40" y="28" width="146" height="26" rx="13" fill="#E8731E"/>
+  <text x="113" y="46" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">レバンス 運用フロー</text>
+  <text x="40" y="84" font-size="26" font-weight="700" fill="#fff">個別相談 → 成約 → 入金確認フロー</text>
+  <text x="40" y="107" font-size="13" fill="#C7D0E2">クレジットカード／銀行振込の両ルートと、銀行振込時の入金確認の流れ　／　最終更新 2026.6.20</text>
+
+  <!-- ===== legend ===== -->
+  <circle cx="48" cy="148" r="7" fill="#5B8DEF"/><text x="62" y="153" font-size="13" font-weight="600" fill="#2A2E37">購入者（ユーザー）</text>
+  <circle cx="205" cy="148" r="7" fill="#7E6BD8"/><text x="219" y="153" font-size="13" font-weight="600" fill="#2A2E37">コーチ（金井さん）</text>
+  <circle cx="360" cy="148" r="7" fill="#E8731E"/><text x="374" y="153" font-size="13" font-weight="600" fill="#2A2E37">LINE対応チーム</text>
+  <circle cx="485" cy="148" r="7" fill="#2BAA8A"/><text x="499" y="153" font-size="13" font-weight="600" fill="#2A2E37">経理（宮本さん）</text>
+  <circle cx="628" cy="148" r="7" fill="#1F2A44"/><text x="642" y="153" font-size="13" font-weight="600" fill="#2A2E37">システム／自動シナリオ</text>
+
+  <!-- ===== 共通セクション ===== -->
+  <text x="40" y="185" font-size="14" font-weight="700" fill="#E8731E">▼ 共通：ここまでは全員同じ</text>
+
+  <!-- step1 -->
+  <rect x="260" y="203" width="560" height="98" rx="13" fill="#fff" stroke="#D9DEE7" stroke-width="1.2"/>
+  <circle cx="260" cy="203" r="14" fill="#1F2A44"/><text x="260" y="208" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+  <rect x="276" y="217" width="45" height="22" rx="11" fill="#EDE9FB"/><text x="298.5" y="232" font-size="12" font-weight="700" fill="#5B3FB0" text-anchor="middle">コーチ</text>
+  <text x="276" y="260" font-size="15.5" font-weight="700" fill="#2A2E37">AI個別キャリアコーチング</text>
+  <text x="276" y="281" font-size="12.5" fill="#5a6273">金井さん（コーチ）がZoomで実施。</text>
+  <line x1="540" y1="303" x2="540" y2="330" stroke="#aeb6c6" stroke-width="2" marker-end="url(#arGray)"/>
+
+  <!-- step2 -->
+  <rect x="260" y="335" width="560" height="116" rx="13" fill="#fff" stroke="#D9DEE7" stroke-width="1.2"/>
+  <circle cx="260" cy="335" r="14" fill="#1F2A44"/><text x="260" y="340" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+  <rect x="276" y="349" width="51" height="22" rx="11" fill="#E9F0FE"/><text x="301.5" y="364" font-size="12" font-weight="700" fill="#2C5BC0" text-anchor="middle">購入者</text>
+  <text x="276" y="392" font-size="15.5" font-weight="700" fill="#2A2E37">その場で申込フォームから申し込み</text>
+  <text x="276" y="413" font-size="12.5" fill="#5a6273">スタンダード／アドバンスのいずれかを申込。</text>
+  <text x="276" y="431" font-size="12.5" fill="#5a6273">支払い方法（クレジット or 銀行振込）を選択。</text>
+  <line x1="540" y1="453" x2="540" y2="480" stroke="#aeb6c6" stroke-width="2" marker-end="url(#arGray)"/>
+
+  <!-- step3 -->
+  <rect x="260" y="485" width="560" height="134" rx="13" fill="#fff" stroke="#D9DEE7" stroke-width="1.2"/>
+  <circle cx="260" cy="485" r="14" fill="#1F2A44"/><text x="260" y="490" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+  <rect x="276" y="499" width="45" height="22" rx="11" fill="#EDE9FB"/><text x="298.5" y="514" font-size="12" font-weight="700" fill="#5B3FB0" text-anchor="middle">コーチ</text>
+  <text x="276" y="542" font-size="15.5" font-weight="700" fill="#2A2E37">面談管理シートを「⚠️ 手続き中」に更新</text>
+  <text x="276" y="563" font-size="12.5" fill="#5a6273">決着ステータスを「⚠️ 手続き中」に変更</text>
+  <text x="276" y="581" font-size="12.5" fill="#5a6273">コース（スタンダード／アドバンス）を選択</text>
+  <text x="276" y="599" font-size="12.5" fill="#5a6273">支払い方法を選択</text>
+  <line x1="540" y1="621" x2="540" y2="648" stroke="#aeb6c6" stroke-width="2" marker-end="url(#arGray)"/>
+
+  <!-- divider -->
+  <rect x="260" y="652" width="560" height="44" rx="13" fill="#1F2A44"/>
+  <text x="540" y="680" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">支払い方法で2ルートに分岐 ↓</text>
+
+  <!-- ===== 分岐コネクタ ===== -->
+  <line x1="540" y1="696" x2="540" y2="724" stroke="#aeb6c6" stroke-width="2"/>
+  <line x1="300" y1="724" x2="780" y2="724" stroke="#aeb6c6" stroke-width="2"/>
+  <line x1="300" y1="724" x2="300" y2="762" stroke="#aeb6c6" stroke-width="2" marker-end="url(#arGray)"/>
+  <line x1="780" y1="724" x2="780" y2="762" stroke="#aeb6c6" stroke-width="2" marker-end="url(#arGray)"/>
+
+  <!-- ===== branch headers ===== -->
+  <rect x="80" y="768" width="440" height="52" rx="13" fill="#5B8DEF"/>
+  <text x="100" y="792" font-size="16" font-weight="700" fill="#fff">Ⓐ クレジットカード払い</text>
+  <text x="100" y="811" font-size="12" fill="#EAF0FF">その場で決済完了 → 自動で進む</text>
+  <rect x="560" y="768" width="440" height="52" rx="13" fill="#E8731E"/>
+  <text x="580" y="792" font-size="16" font-weight="700" fill="#fff">Ⓑ 銀行振込払い</text>
+  <text x="580" y="811" font-size="12" fill="#FDEAD9">入金確認に人の手が入る</text>
+
+  <!-- ===== A列（クレジット・青矢印） ===== -->
+  <!-- A1 -->
+  <rect x="80" y="840" width="440" height="90" rx="13" fill="#fff" stroke="#D9DEE7" stroke-width="1.2"/>
+  <rect x="96" y="854" width="64" height="22" rx="11" fill="#E7EAF2"/><text x="128" y="869" font-size="12" font-weight="700" fill="#1F2A44" text-anchor="middle">システム</text>
+  <text x="96" y="897" font-size="15.5" font-weight="700" fill="#2A2E37">決済完了</text>
+  <text x="96" y="918" font-size="12.5" fill="#5a6273">フォーム上でカード決済が即時完了。</text>
+  <line x1="300" y1="932" x2="300" y2="957" stroke="#5B8DEF" stroke-width="2" marker-end="url(#arBlue)"/>
+  <!-- A2 -->
+  <rect x="80" y="960" width="440" height="110" rx="13" fill="#fff" stroke="#D9DEE7" stroke-width="1.2"/>
+  <rect x="96" y="974" width="64" height="22" rx="11" fill="#E7EAF2"/><text x="128" y="989" font-size="12" font-weight="700" fill="#1F2A44" text-anchor="middle">システム</text>
+  <text x="96" y="1017" font-size="15.5" font-weight="700" fill="#2A2E37">決済完了シナリオが自動配信</text>
+  <text x="96" y="1038" font-size="12.5" fill="#5a6273">決済完了をトリガーに購入者へ配信。</text>
+  <text x="96" y="1056" font-size="12.5" font-weight="700" fill="#5B8DEF">→ このあと合流（下）へ。</text>
+
+  <!-- ===== B列（銀行振込・オレンジ矢印・主役） ===== -->
+  <!-- B0（④ コーチ→経理 申込報告） -->
+  <rect x="557" y="837" width="446" height="114" rx="15" fill="#FBEAD9"/>
+  <rect x="560" y="840" width="440" height="108" rx="13" fill="#fff" stroke="#E8731E" stroke-width="2"/>
+  <circle cx="560" cy="840" r="14" fill="#1F2A44"/><text x="560" y="845" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+  <rect x="576" y="854" width="45" height="22" rx="11" fill="#EDE9FB"/><text x="598.5" y="869" font-size="12" font-weight="700" fill="#5B3FB0" text-anchor="middle">コーチ</text>
+  <text x="576" y="897" font-size="15.5" font-weight="700" fill="#2A2E37">経理へ申し込み報告を連携</text>
+  <text x="576" y="918" font-size="12.5" fill="#5a6273">銀行振込の場合、コーチがChatwork</text>
+  <text x="576" y="936" font-size="12.5" fill="#5a6273">「【レバンス】経理_入金確認連携」へ報告。</text>
+  <line x1="780" y1="950" x2="780" y2="975" stroke="#E8731E" stroke-width="2" marker-end="url(#arOrange)"/>
+  <!-- B1 -->
+  <rect x="557" y="975" width="446" height="114" rx="15" fill="#FBEAD9"/>
+  <rect x="560" y="978" width="440" height="108" rx="13" fill="#fff" stroke="#E8731E" stroke-width="2"/>
+  <rect x="576" y="992" width="64" height="22" rx="11" fill="#E7EAF2"/><text x="608" y="1007" font-size="12" font-weight="700" fill="#1F2A44" text-anchor="middle">システム</text>
+  <text x="576" y="1035" font-size="15.5" font-weight="700" fill="#2A2E37">募集用LINEから銀行振込シナリオ配信</text>
+  <text x="576" y="1056" font-size="12.5" fill="#5a6273">振込先・金額を案内。</text>
+  <text x="576" y="1074" font-size="12.5" fill="#5a6273">「振込後にご連絡ください」と依頼文を記載。</text>
+  <line x1="780" y1="1088" x2="780" y2="1113" stroke="#E8731E" stroke-width="2" marker-end="url(#arOrange)"/>
+  <!-- B2 -->
+  <rect x="557" y="1113" width="446" height="96" rx="15" fill="#FBEAD9"/>
+  <rect x="560" y="1116" width="440" height="90" rx="13" fill="#fff" stroke="#E8731E" stroke-width="2"/>
+  <rect x="576" y="1130" width="51" height="22" rx="11" fill="#E9F0FE"/><text x="601.5" y="1145" font-size="12" font-weight="700" fill="#2C5BC0" text-anchor="middle">購入者</text>
+  <text x="576" y="1173" font-size="15.5" font-weight="700" fill="#2A2E37">振込 → LINEに「振り込みました」と連絡</text>
+  <text x="576" y="1194" font-size="12.5" fill="#5a6273">購入者が振込後、募集用LINEへ完了連絡。</text>
+  <line x1="780" y1="1208" x2="780" y2="1233" stroke="#E8731E" stroke-width="2" marker-end="url(#arOrange)"/>
+  <!-- B3 -->
+  <rect x="557" y="1233" width="446" height="96" rx="15" fill="#FBEAD9"/>
+  <rect x="560" y="1236" width="440" height="90" rx="13" fill="#fff" stroke="#E8731E" stroke-width="2"/>
+  <rect x="576" y="1250" width="118" height="22" rx="11" fill="#FBEAD9"/><text x="635" y="1265" font-size="12" font-weight="700" fill="#B5560F" text-anchor="middle">LINE対応チーム</text>
+  <text x="576" y="1293" font-size="15.5" font-weight="700" fill="#2A2E37">経理へ入金確認を依頼</text>
+  <text x="576" y="1314" font-size="12.5" fill="#5a6273">経理連携チャットワークで宮本さんに依頼。</text>
+  <line x1="780" y1="1328" x2="780" y2="1353" stroke="#E8731E" stroke-width="2" marker-end="url(#arOrange)"/>
+  <!-- B4 -->
+  <rect x="557" y="1353" width="446" height="96" rx="15" fill="#FBEAD9"/>
+  <rect x="560" y="1356" width="440" height="90" rx="13" fill="#fff" stroke="#E8731E" stroke-width="2"/>
+  <rect x="576" y="1370" width="116" height="22" rx="11" fill="#E2F4EE"/><text x="634" y="1385" font-size="12" font-weight="700" fill="#1C7C63" text-anchor="middle">経理（宮本さん）</text>
+  <text x="576" y="1413" font-size="15.5" font-weight="700" fill="#2A2E37">入金を確認 → CSVを共有</text>
+  <text x="576" y="1434" font-size="12.5" fill="#5a6273">確認次第チャットワークでCSVを共有。</text>
+  <line x1="780" y1="1448" x2="780" y2="1473" stroke="#E8731E" stroke-width="2" marker-end="url(#arOrange)"/>
+  <!-- B5 -->
+  <rect x="557" y="1473" width="446" height="96" rx="15" fill="#FBEAD9"/>
+  <rect x="560" y="1476" width="440" height="90" rx="13" fill="#fff" stroke="#E8731E" stroke-width="2"/>
+  <rect x="576" y="1490" width="118" height="22" rx="11" fill="#FBEAD9"/><text x="635" y="1505" font-size="12" font-weight="700" fill="#B5560F" text-anchor="middle">LINE対応チーム</text>
+  <text x="576" y="1533" font-size="15.5" font-weight="700" fill="#2A2E37">CSVで入金照合 → ステータス更新</text>
+  <text x="576" y="1554" font-size="12.5" fill="#5a6273">スプレッドシートを「入金確認済み」に。</text>
+  <line x1="780" y1="1568" x2="780" y2="1593" stroke="#E8731E" stroke-width="2" marker-end="url(#arOrange)"/>
+  <!-- B6 -->
+  <rect x="557" y="1593" width="446" height="96" rx="15" fill="#FBEAD9"/>
+  <rect x="560" y="1596" width="440" height="90" rx="13" fill="#fff" stroke="#E8731E" stroke-width="2"/>
+  <rect x="576" y="1610" width="118" height="22" rx="11" fill="#FBEAD9"/><text x="635" y="1625" font-size="12" font-weight="700" fill="#B5560F" text-anchor="middle">LINE対応チーム</text>
+  <text x="576" y="1653" font-size="15.5" font-weight="700" fill="#2A2E37">コース別の決済完了アクションを付与</text>
+  <text x="576" y="1674" font-size="12.5" fill="#5a6273">スタンダード／アドバンス別に付与し自動進行。</text>
+
+  <!-- ===== 合流コネクタ（両列 → 中央へ1本） ===== -->
+  <line x1="300" y1="1070" x2="300" y2="1704" stroke="#5B8DEF" stroke-width="2"/>
+  <line x1="780" y1="1689" x2="780" y2="1704" stroke="#E8731E" stroke-width="2"/>
+  <line x1="300" y1="1704" x2="780" y2="1704" stroke="#aeb6c6" stroke-width="2"/>
+  <line x1="540" y1="1704" x2="540" y2="1720" stroke="#aeb6c6" stroke-width="2" marker-end="url(#arGray)"/>
+
+  <!-- ===== 合流ボックス ===== -->
+  <rect x="90" y="1722" width="900" height="170" rx="14" fill="#1F2A44"/>
+  <text x="114" y="1756" font-size="16" font-weight="700" fill="#fff">▼ 合流：どちらのルートも最終的にここへ</text>
+  <rect x="114" y="1774" width="852" height="56" rx="10" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.18"/>
+  <text x="130" y="1797" font-size="12.5" font-weight="700" fill="#E8731E">STEP ① 購入者</text>
+  <text x="130" y="1818" font-size="13.5" fill="#dfe4f0">購入者専用LINEへの案内が届く → 専用LINEに登録</text>
+  <rect x="114" y="1836" width="852" height="56" rx="10" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.18"/>
+  <text x="130" y="1859" font-size="12.5" font-weight="700" fill="#E8731E">STEP ② 購入者</text>
+  <text x="130" y="1880" font-size="13.5" fill="#dfe4f0">会員サイトに入り、1回目の個別セッションを予約</text>
+
+  <!-- ===== 例外対応セクション ===== -->
+  <rect x="40" y="1920" width="1000" height="234" rx="14" fill="#FFF7EF" stroke="#E8731E" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="64" y="1952" font-size="15" font-weight="700" fill="#B5560F">▼【銀行振込ルートの例外対応】入金の連絡が来ない・忘れているとき</text>
+  <text x="64" y="1976" font-size="12.5" fill="#7a3e0c">LINE対応チームが毎日シートを確認し、連絡漏れを取りこぼさないためのフォロー。</text>
+
+  <!-- 例外 box1 -->
+  <rect x="64" y="1996" width="280" height="128" rx="12" fill="#fff" stroke="#D9DEE7" stroke-width="1.2"/>
+  <rect x="80" y="2010" width="118" height="22" rx="11" fill="#FBEAD9"/><text x="139" y="2025" font-size="12" font-weight="700" fill="#B5560F" text-anchor="middle">LINE対応チーム</text>
+  <text x="80" y="2054" font-size="14.5" font-weight="700" fill="#2A2E37">① 毎日シートを確認</text>
+  <text x="80" y="2077" font-size="12" fill="#5a6273">ステータス「成約」かつ</text>
+  <text x="80" y="2096" font-size="12" fill="#5a6273">銀行振込の行をチェック</text>
+
+  <!-- 例外 arrow1 -->
+  <line x1="348" y1="2060" x2="396" y2="2060" stroke="#E8731E" stroke-width="2" marker-end="url(#arOrange)"/>
+
+  <!-- 例外 box2 -->
+  <rect x="400" y="1996" width="280" height="128" rx="12" fill="#fff" stroke="#D9DEE7" stroke-width="1.2"/>
+  <rect x="416" y="2010" width="42" height="22" rx="11" fill="#E7EAF2"/><text x="437" y="2025" font-size="12" font-weight="700" fill="#1F2A44" text-anchor="middle">条件</text>
+  <text x="416" y="2054" font-size="14.5" font-weight="700" fill="#2A2E37">② 成約日＋2日でも未連絡</text>
+  <text x="416" y="2077" font-size="12" fill="#5a6273">成約になった日から2日経過しても</text>
+  <text x="416" y="2096" font-size="12" fill="#5a6273">入金の連絡が来ていない</text>
+
+  <!-- 例外 arrow2 -->
+  <line x1="684" y1="2060" x2="732" y2="2060" stroke="#E8731E" stroke-width="2" marker-end="url(#arOrange)"/>
+
+  <!-- 例外 box3 -->
+  <rect x="736" y="1996" width="280" height="128" rx="12" fill="#fff" stroke="#D9DEE7" stroke-width="1.2"/>
+  <rect x="752" y="2010" width="118" height="22" rx="11" fill="#FBEAD9"/><text x="811" y="2025" font-size="12" font-weight="700" fill="#B5560F" text-anchor="middle">LINE対応チーム</text>
+  <text x="752" y="2054" font-size="14.5" font-weight="700" fill="#2A2E37">③ 入金予定日を伺う連絡</text>
+  <text x="752" y="2077" font-size="12" fill="#5a6273">購入者へ「入金予定日は？」と</text>
+  <text x="752" y="2096" font-size="12" fill="#5a6273">フォローのご連絡を送る</text>
+
+  <!-- ===== 連携先メモ ===== -->
+  <rect x="40" y="2174" width="1000" height="120" rx="12" fill="#FBEAD9"/>
+  <rect x="40" y="2174" width="6" height="120" rx="3" fill="#E8731E"/>
+  <text x="62" y="2204" font-size="14.5" font-weight="700" fill="#B5560F">■ 経理連携先チャットワーク：【レバンス】経理_入金確認連携</text>
+  <text x="62" y="2228" font-size="13" font-weight="700" fill="#B5560F">（Chatworkグループ：社内メンバーに共有済み）</text>
+  <text x="62" y="2256" font-size="12.5" fill="#7a3e0c">・銀行振込の成約後、購入者から入金連絡があったタイミングで LINE対応チーム → 経理へ確認を依頼。</text>
+  <text x="62" y="2276" font-size="12.5" fill="#7a3e0c">・入金確認後、経理からチャットワークでCSVを共有。　※成約が増えたら毎日定時のCSV共有に切替予定。</text>
+</svg>
+</div>
+</body>
+</html>
